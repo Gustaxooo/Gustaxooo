@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lilica</title>
+<style>
+  body, html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #ffc0cb url('https://i.postimg.cc/L8wFcMqh/file-00000000ec98622fba1b75d0b901370e.png') no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed;
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+
+  #screen2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 50px;
+  }
+
+  .panel {
+    background: rgba(255,255,255,0.8);
+    padding: 25px;
+    border-radius: 16px;
+    max-width: 400px;
+    width: 90%;
+    margin-bottom: 40px;
+    margin-left: 10px;
+    box-sizing: border-box;
+    text-align: left;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 1s ease, transform 1s ease;
+  }
+
+  .eyes-panel img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 10px;
+  }
+
+  .show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+</style>
+</head>
+<body>
+
+<div id="screen2">
+  <div class="panel panel1">
+    <p>Hoje você completa 17 anos, e para mim ainda é a princesinha da foto da motinha, minha neném. Sei que você não gosta muito de comemorar, mas é um dia importante, e eu fico muito feliz por poder passar o seu primeiro aniversário aqui ao seu lado. Espero que aproveite bastante cada momento. Que você tenha muitos e muitos anos de vida, que nunca te falte saúde, e que Deus te abençoe, te proteja e guie seus passos até os seus sonhos. Você merece uma vida cheia de paz, carinho e amor, e que conquiste muito mais do que imagina. Você é muito esforçada, e a sua fé em Deus é linda, isso me inspira e me faz te admirar ainda mais. Sei que você já passou por experiências difíceis e talvez seja um pouco desconfiada, mas eu te prometo que tenho muito a te oferecer e não vou desistir até te fazer se sentir completamente amada. Por enquanto são só palavras, mas meu plano vai muito além do que você imagina. Quero que você conheça o mundo, quero que o mundo conheça você, e quero ser a pessoa que estará ao seu lado em cada situação, mostrando que você sempre terá uma casa e alguém para te apoiar. Vou te apresentar tudo o que existe de mais bonito, porque você merece ser reconhecida e amada do jeito que sempre deveria ter sido.</p>
+  </div>
+
+  <div class="panel eyes-panel panel2">
+    <img src="https://i.postimg.cc/qv7RG0nq/1759666836607-2.jpg" alt="Olhos de vocês em close-up">
+    <p>Amo os meus olhos por refletirem os seus, por poder admirar cada detalhe seu, cada brilho, cada expressão. Estar perto de você, mesmo que só na imaginação agora, me faz sentir completo, sinto que finalmente posso descansar em paz. Obrigado por tudo.</p>
+  </div>
+
+  <div class="panel eyes-panel panel3">
+    <img src="https://i.postimg.cc/J0kb4T91/1759607898758-2.jpg" alt="Nova foto">
+    <p>Amor, ano que vem eu espero estar aí com você. Não só mandar mensagens ou ver fotos, mas te abraçar de verdade, ouvir sua risada, olhar esses olhos lindos seus e te dizer pessoalmente o quanto eu te admiro e o quanto você é especial.</p>
+    <p>Feliz aniversário, meu amor.</p>
+    <p>Eu te amo. 💕</p>
+  </div>
+</div>
+
+<script>
+  window.addEventListener('load', () => {
+    const panels = document.querySelectorAll('.panel');
+    panels.forEach((panel, index) => {
+      setTimeout(() => {
+        panel.classList.add('show');
+      }, index * 500);
+    });
+  });
+</script>
+
+</body>
+  </html>
